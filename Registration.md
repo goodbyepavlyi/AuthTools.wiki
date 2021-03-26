@@ -39,4 +39,6 @@ The user can register through Authenticator App through entering the `Secret key
 3. Scan the QR Code.
 4. Account has been added.
 
+## Email recovery system
+:warning: Planning - Allows players to recover the lost account in-case of losing access to Authenticator App or Recovery Code.
 
