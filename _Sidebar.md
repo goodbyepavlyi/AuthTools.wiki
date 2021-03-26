@@ -1,1 +1,1 @@
-s
+* [Home](https://github.com/pavlyi1/AuthTools/wiki/Home)
