@@ -6,13 +6,13 @@ The user can register through Authenticator App through entering the `Secret key
 ### Setup with Secret Key
 <p align="center">
   1.
-  <img src="https://github.com/pavlyi1/AuthTools/blob/main/images/setup_authenticator_app_open_authenticator_app.jpg" width="256" height="550">
+  <img src="https://github.com/pavlyi1/AuthTools/blob/main/images/setup_authenticator_app_open_authenticator_app.jpg" width="150" height="330">
   2.
-  <img src="https://github.com/pavlyi1/AuthTools/blob/main/images/setup_authenticator_app_click_on_enter_setup_key.jpg" width="256" height="550">
+  <img src="https://github.com/pavlyi1/AuthTools/blob/main/images/setup_authenticator_app_click_on_enter_setup_key.jpg" width="150" height="330">
   3.
-  <img src="https://github.com/pavlyi1/AuthTools/blob/main/images/setup_authenticator_app_fill_out_credentials.jpg" width="256" height="550">
+  <img src="https://github.com/pavlyi1/AuthTools/blob/main/images/setup_authenticator_app_fill_out_credentials.jpg" width="150" height="330">
   4.
-  <img src="https://github.com/pavlyi1/AuthTools/blob/main/images/setup_authenticator_app_account_added.jpg" width="256" height="550">
+  <img src="https://github.com/pavlyi1/AuthTools/blob/main/images/setup_authenticator_app_account_added.jpg" width="150" height="330">
 </p>
 <br>
 
@@ -24,13 +24,13 @@ The user can register through Authenticator App through entering the `Secret key
 ### Setup with QR Code
 <p align="center">
   1.
-  <img src="https://github.com/pavlyi1/AuthTools/blob/main/images/setup_authenticator_app_open_authenticator_app.jpg" width="256" height="550">
+  <img src="https://github.com/pavlyi1/AuthTools/blob/main/images/setup_authenticator_app_open_authenticator_app.jpg" width="150" height="330">
   2.
-  <img src="https://github.com/pavlyi1/AuthTools/blob/main/images/setup_authenticator_app_click_on_enter_setup_key.jpg" width="256" height="550">
+  <img src="https://github.com/pavlyi1/AuthTools/blob/main/images/setup_authenticator_app_click_on_enter_setup_key.jpg" width="150" height="330">
   3.
-  <img src="https://github.com/pavlyi1/AuthTools/blob/main/images/setup_authenticator_app_fill_out_credentials.jpg" width="256" height="550">
+  <img src="https://github.com/pavlyi1/AuthTools/blob/main/images/setup_authenticator_app_fill_out_credentials.jpg" width="150" height="330">
   4.
-  <img src="https://github.com/pavlyi1/AuthTools/blob/main/images/setup_authenticator_app_account_added.jpg" width="256" height="550">
+  <img src="https://github.com/pavlyi1/AuthTools/blob/main/images/setup_authenticator_app_account_added.jpg" width="150" height="330">
 </p>
 <br>
 
