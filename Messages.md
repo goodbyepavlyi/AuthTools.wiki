@@ -5,7 +5,7 @@ with which you can change messages.
 ```yml
 ###################################
 #                                 #
-#   AuthTools v1.3                #
+#   AuthTools v1.4                #
 #                                 #
 #   Author: Pavlyi                #
 #   Website: http://pavlyi.eu     #
