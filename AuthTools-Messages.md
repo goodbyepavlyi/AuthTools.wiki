@@ -1,4 +1,3 @@
-## AuthTools Messages
 The first time you run plugin AuthTools, the plugin creates `messages.yml` file in the plugins/AuthTools folder,
 with which you can change messages.
 
