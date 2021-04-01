@@ -5,7 +5,7 @@ with which you can configure settings.
 ```yml
 ###################################
 #                                 #
-#   AuthTools v1.4                #
+#   AuthTools                     #
 #                                 #
 #   Author: Pavlyi                #
 #   Website: http://pavlyi.eu     #
@@ -54,6 +54,10 @@ settings:
     hookIntoNLogin: false
     # Enable actions only when requested by API?
     actionsOnlyWithAPI: false
+    # Should we hook with BungeeCord?
+    bungeeCord: false
+    # Send player to this BungeeCord server after register/login
+    sendPlayerTo: ''
     # Enter here your server name to show when players scan QR Code
     serverName: "Minecraft Server"
 
@@ -114,15 +118,14 @@ settings:
             useInLogin: true
         
         register:
-            title: "&c&lRegister"
+            title: ""
             subtitle: ""
-            actionbar: "&fEnter &csecret key &finto &capp &for scan the &cQR Code&f!"
+            actionbar: "&cRegister &f- Enter &csecret key &finto &capp &for scan the &cQR Code&f!"
         
         login:
-            title: "&c&lRegister"
+            title: "&c&lLogin"
             subtitle: ""
-            actionbar: "&fEnter &csecret key &finto &capp &for scan the &cQR Code&f!"
-            
+            actionbar: "&fEnter &cverification code &ffrom &cAuthenticator app&f!"
 ```
 
 To change settings on a running server, save your changes to config.yml and use
