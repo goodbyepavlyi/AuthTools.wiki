@@ -1,4 +1,4 @@
-* **AuthTools**
+* AuthTools
     * [Home](https://github.com/pavlyi1/AuthTools/wiki/Home)
     * Plugin
         * [Releases](https://github.com/pavlyi1/AuthTools/releases)
@@ -8,7 +8,7 @@
     * For Developers
         * [Hooking into AuthTools](https://github.com/pavlyi1/AuthTools/wiki/Hooking-into-AuthTools)
 
-* **AuthToolsBungee**
+* AuthToolsBungee
     * [Home](https://github.com/pavlyi1/AuthTools/wiki/Home)
     * Plugin
         * [Releases](https://github.com/pavlyi1/AuthTools/releases)
