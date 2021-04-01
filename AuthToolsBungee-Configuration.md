@@ -31,6 +31,6 @@ serverSwitchRequiresAuth: true
 serverSwitchRequiresAuthKickMessage: "&cAuthorization required!"
 ```
 
-To change settings on a running server, save your changes to config.yml and restart server.
+To change settings on a running server, you need to save your changes to config.yml and restart server.
 
 ---
