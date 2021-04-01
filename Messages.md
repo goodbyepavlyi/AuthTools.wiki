@@ -5,13 +5,14 @@ with which you can change messages.
 ```yml
 ###################################
 #                                 #
-#   AuthTools v1.4                #
+#   AuthTools                     #
 #                                 #
 #   Author: Pavlyi                #
 #   Website: http://pavlyi.eu     #
 #                                 #
 ###################################
 
+noPermissions: "&f[&cAuthTools&f] &fNo permissions!"
 pluginReloaded: "&f[&cAuthTools&f] &cAuthTools &fconfiguration was reloaded!"
 playerNotFound: "&f[&cAuthTools&f] &c%player% &fwas not found!"
 onlyPlayerCanExecuteCommand: "&f[&cAuthTools&f] &fOnly player can execute this command!"
@@ -29,6 +30,7 @@ commands:
         - " &f- &c/authtools info <player> &f| &cShows a realtime info about user"
         - " &f- &c/authtools setspawn &f| &cSets a spawn location"
         - " &f- &c/authtools setlobby &f| &cSets a lobby location"
+        - " &f- &c/authtools import <backend> &f| &cImports data from a backend to another backend"
         - " &f- &c/authtools about &f| &cShows a info about plugin"
         - " &f- &c/authtools reload &f| &cReloads a plugin"
         - ""
@@ -77,6 +79,7 @@ commands:
         setlobbyusage: "&f[&cAuthTools&f] &fUsage: &c/authtools setlobby"
         setspawn: "&f[&cAuthTools&f] &cSpawn &flocation has been setted up!"
         setlobby: "&f[&cAuthTools&f] &cLobby &flocation has been setted up!"
+        importusage: "&f[&cAuthTools&f] &fUsage: &c/authtools import <backend>"
 
         reset:
             playerDoesntHave2FAenabled: "&f[&cAuthTools&f] &c%player% &fdoesn't have &c2FA &fenabled!"
@@ -87,6 +90,11 @@ commands:
             switchedToConnection: "&f[&cAuthTools&f] &fSucessfully switched to &c%connectionType%&f!"
             couldntSwitchConnection: "&f[&cAuthTools&f] &fCouldn't switch to &c%connectionType%&f!"
             wrongConnectionType: "&f[&cAuthTools&f] &c%connectionType% &fis not a right connection type! Enter &cYAML&f, &cMYSQL &for &cSQLITE&f!"
+
+        import:
+            sucessfullyImported: "&f[&cAuthTools&f] &c%importedType% &fhas been successfully imported to &c%currentBackend%&f!"
+            errorWhileImporting: "&f[&cAuthTools&f] &fError while importing backends!"
+            incorrectType: "&f[&cAuthTools&f] &fIncorrect type!"
 
     2fa:
         setup:
