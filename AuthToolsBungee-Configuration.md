@@ -1,5 +1,4 @@
-## AuthTools Configuration
-The first time you run plugin AuthTools, the plugin creates `config.yml` file in the plugins/AuthTools folder,
+The first time you run plugin AuthToolsBungee, the plugin creates `config.yml` file in the plugins/AuthToolsBungee folder,
 with which you can configure settings.
 
 ```yml
@@ -32,7 +31,6 @@ serverSwitchRequiresAuth: true
 serverSwitchRequiresAuthKickMessage: "&cAuthorization required!"
 ```
 
-To change settings on a running server, save your changes to config.yml and use
-`/authtools reload`.
+To change settings on a running server, save your changes to config.yml and restart server.
 
 ---
