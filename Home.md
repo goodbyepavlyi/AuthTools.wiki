@@ -14,7 +14,7 @@
 * When the plugin is listening only for APIs actions you have to control actions in your plugin that you wanna use API in.
 
 ### How does AuthTools communicate with AuthToolsBungee?
-* Via plugin messages. When player logs in or registers AuthTools sends a plugin message to AuthToolsBungee and players gets removed from list.
+* Via plugin messages. When player logs in or registers AuthTools sends a plugin message to AuthToolsBungee and allows the player to use commands and server switching again.
 
 ## Navigation Pane
 * [Home](https://github.com/pavlyi1/AuthTools/wiki/Home)
