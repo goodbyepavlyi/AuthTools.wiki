@@ -40,5 +40,9 @@ The user can register through Authenticator App through entering the `Secret key
 4. Account has been added.
 
 ## Email recovery system
-:warning: Planning - Allows players to recover the lost account in-case of losing access to Authenticator App or Recovery Code.
+:warning: Work in progress - Allows players to recover the lost account in-case of losing access to Authenticator App or Recovery Code.
+
+## Discord & Telegram Authorization & Recovery system
+:warning: Planning - Allows players to authorize unknown attempts to unlock account or recover the lost account in-case of losing access to Authenticator App or Recovery Code.
+
 
