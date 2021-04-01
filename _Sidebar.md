@@ -12,4 +12,4 @@
     * [Home](https://github.com/pavlyi1/AuthTools/wiki/AuthToolsBungee)
     * Plugin
         * [Releases](https://github.com/pavlyi1/AuthTools/releases)
-        * [Configuration](https://github.com/pavlyi1/AuthTools/wiki/Configuration)
+        * [Configuration](https://github.com/pavlyi1/AuthTools/wiki/AuthToolsBungee-Configuration)
