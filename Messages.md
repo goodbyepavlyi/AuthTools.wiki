@@ -1,4 +1,4 @@
-The first time you run plugin AuthTools, the plugin creates `messages.yml` file in the plugins/AuthTools folder,
+The first time you run the plugin AuthTools, the plugin creates a `messages.yml` file in the plugins/AuthTools folder,
 with which you can change messages.
 
 ```yml
