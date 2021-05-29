@@ -1,4 +1,4 @@
-The first time you run the plugin AuthToolsBungee, the plugin creates `config.yml` file in the plugins/AuthToolsBungee folder,
+The first time you run the plugin AuthToolsBungee, the plugin creates `config.yml` file in the `plugins/AuthToolsBungee` folder,
 with which you can configure settings.
 
 ```yml
