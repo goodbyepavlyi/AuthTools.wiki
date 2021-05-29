@@ -2,7 +2,7 @@
 
 ### <strong>What's an AuthToolsBungee?</strong>
 <ul>
-<li>AuthToolsBungee is a addon for AuthTools, that makes players and your proxy more secure if your using BungeeCord.</li>
+<li>AuthToolsBungee is a addon for AuthTools, that makes your proxy more secure if your using BungeeCord.</li>
 </ul>
 
 ### <strong>How does AuthToolsBungee work?</strong>
