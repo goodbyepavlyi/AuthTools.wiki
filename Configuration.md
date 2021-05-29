@@ -1,5 +1,5 @@
 ## AuthTools Configuration
-The first time you run plugin AuthTools, the plugin creates `config.yml` file in the plugins/AuthTools folder,
+The first time you run the plugin AuthTools, the plugin creates a `config.yml` file in the plugins/AuthTools folder,
 with which you can configure settings.
 
 ```yml
