@@ -1,4 +1,4 @@
-<span>AuthTools</span>
+**<h1>AuthTools</h1>**
 * [Home](https://github.com/pavlyi1/AuthTools/wiki/AuthTools-Home)
 * Plugin
     * [Releases](https://github.com/pavlyi1/AuthTools/releases)
