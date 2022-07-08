@@ -1,4 +1,4 @@
-# AuthTools <img src="https://github.com/pavlyi1/AuthTools/raw/main/images/pluginLogo-32.png"></img>
+# AuthTools <img src="https://github.com/goodbyepavlyi/AuthTools/raw/main/images/pluginLogo-32.png"></img>
 
 ### What's AuthTools?
 * AuthTools is a plugin for your server that can be a standalone plugin, hook for an AuthMe and nLogin, or just do actions with the API.
@@ -17,11 +17,9 @@
 * Via plugin messages. When the player logs in or registers AuthTools sends a plugin message to AuthToolsBungee and allows the player to use commands and server switching again.
 
 ## Navigation Pane
-* [Home](https://github.com/pavlyi1/AuthTools/wiki/Home)
+* [Home](https://github.com/goodbyepavlyi/AuthTools/wiki/Home)
 * Plugin
-    * [Releases](https://github.com/pavlyi1/AuthTools/releases)
-    * [Configuration](https://github.com/pavlyi1/AuthTools/wiki/Configuration)
-    * [Messages](https://github.com/pavlyi1/AuthTools/wiki/Messages)
-    * [Registration](https://github.com/pavlyi1/AuthTools/wiki/Registration)
-* For Developers
-    * [Hooking into AuthTools](https://docs.pavlyi.eu/)
+    * [Releases](https://github.com/goodbyepavlyi/AuthTools/releases)
+    * [Configuration](https://github.com/goodbyepavlyi/AuthTools/wiki/Configuration)
+    * [Messages](https://github.com/goodbyepavlyi/AuthTools/wiki/Messages)
+    * [Registration](https://github.com/goodbyepavlyi/AuthTools/wiki/Registration)
