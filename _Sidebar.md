@@ -5,8 +5,6 @@
     * [Configuration](https://github.com/pavlyi1/AuthTools/wiki/Configuration)
     * [Messages](https://github.com/pavlyi1/AuthTools/wiki/Messages)
     * [Registration](https://github.com/pavlyi1/AuthTools/wiki/Registration)
-* For Developers
-    * [Hooking into AuthTools](https://docs.pavlyi.eu/)
 
 **<h1>AuthToolsBungee</h1>**
 * [Home](https://github.com/pavlyi1/AuthTools/wiki/AuthToolsBungee-Home)
