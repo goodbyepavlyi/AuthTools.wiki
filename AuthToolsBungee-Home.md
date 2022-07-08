@@ -1,4 +1,4 @@
-# AuthToolsBungee <img src="https://github.com/pavlyi1/AuthTools/raw/main/images/pluginLogo-32.png"></img>
+# AuthToolsBungee <img src="https://github.com/goodbyepavlyi/AuthTools/raw/main/images/pluginLogo-32.png"></img>
 
 ### <strong>What's an AuthToolsBungee?</strong>
 <ul>
